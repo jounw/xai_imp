@@ -1,4 +1,4 @@
-### IDK. Someone please do this research if interested.
+## Someone please do this research if interested.
 
  TL;DR: Post-hoc interpretability has no ground truth, so we never really know if the explanations reflect what the NN is actually doing. Let's use the Internal Model Principle (IMP) from control theory as an a priori ground truth to quantitatively predict and score interpretability methods.
 
@@ -16,4 +16,4 @@
 3. Since we mathematically know the exact disturbance generator beforehand, we can quantitatively predict what the interpretability tool should find before even looking inside the network—and actually score it.
 
 
-Anyway, I'm too lazy to run the experiments myself. Might be total BS, might be a NeurIPS/ICML paper. IDK.
+Anyway, I'm too lazy to run the experiments myself. Might be total BS, might be a NeurIPS/ICML paper. Good luck. Please mail me. 
